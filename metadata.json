@@ -1,0 +1,5 @@
+{
+  "name": "Strategic Planning Agent",
+  "description": "A NotebookLM-inspired strategic planning tool that guides users through Internal Analysis, External Analysis, and Strategic Positioning using the KO GPT methodology.",
+  "requestFramePermissions": []
+}
